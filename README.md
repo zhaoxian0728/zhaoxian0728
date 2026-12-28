@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi there, I'm Zhaoxian 👋
 
 Sophomore @ National University of Singapore (NUS) · ASEAN Undergraduate Scholar
