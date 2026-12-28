@@ -5,12 +5,14 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=1B98A6&center=true&vCenter=true&width=700&lines=ML%2FAI+Engineer+Intern+%40+SafetyDuck+AI;Building+recommenders%2C+agents+and+vision+models;ASEAN+Undergraduate+Scholar" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tanzhaoxian/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zhaoxian0728@gmail.com)
 
 </div>
 
 ## 👋 About Me
 
-I'm **Zhaoxian**, currently a **second year undergraduate at National University of Singapore (NUS)**.
+I'm **Zhao Xian**, currently a **second year undergraduate at the National University of Singapore (NUS)**.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&width=600&lines=ME+%2B+CS+%40+NUS;ML%2FAI+Engineer+Intern+%40+SafetyDuck+AI;Building+recommenders%2C+agents+and+vision+models)](https://git.io/typing-svg)
 
 - 🔭 **Now:** ML/AI Engineer Intern at **SafetyDuck AI**
 - 🌱 **Learning:** ML foundations and AI engineering
