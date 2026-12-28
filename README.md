@@ -1,21 +1,57 @@
-# Hi there, I'm Zhaoxian 👋
+<div align="center">
 
-Sophomore @ National University of Singapore (NUS) · ASEAN Undergraduate Scholar
-Passionate in Agentic AI, Machine Learning & full-stack development 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f4c75,100:1b98a6&height=220&section=header&text=Tan%20Zhao%20Xian&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=ME%20%2B%20CS%20%40%20NUS%20%7C%20ML%2FAI%20Engineer&descSize=18&descAlignY=58" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=1B98A6&center=true&vCenter=true&width=700&lines=ML%2FAI+Engineer+Intern+%40+SafetyDuck+AI;Building+recommenders%2C+agents+and+vision+models;ASEAN+Undergraduate+Scholar" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tanzhaoxian/)
+
+</div>
+
+## 👋 About Me
+
+I'm **Zhaoxian**, currently a **second year undergraduate at National University of Singapore (NUS)**.
+
+- 🔭 **Now:** ML/AI Engineer Intern at **SafetyDuck AI**
+- 🌱 **Learning:** ML foundations and AI engineering
+- 🏀 **Outside code:** Basketball Head at CAPT, and finished my first full marathon in 2026
+
+## 💼 Experience
+
+**ML/AI Engineer Intern, SafetyDuck AI** · Jun 2026 to Present
+- Building text-to-video semantic search for construction CCTV footage
+- Training object detection models for construction machinery
 
 ## 🚀 Featured Projects
 
+<table>
+<tr>
+<td width="33%" valign="top">
+
 ### 🛒 [NovaRec](https://github.com/zhaoxian0728/NovaRec)
 Product recommender on Amazon Reviews (300K items)
-- **2.7x** Recall@100 over a popularity baseline
-- **+24%** NDCG@10 with an XGBoost ranker
 
-### 💬 [VoicePay (DCTA)](https://github.com/zhaoxian0728/Direct-Conversational-Transaction-Agent-DCTA-)
-Turns voice or text into payment drafts that the user approves
-- Blocked **31/31** test prompt attacks
+**2.7x** Recall@100 vs popularity baseline · **+24%** NDCG@10
 
-### 🔍 [Agentic AML Triage](https://github.com/zhaoxian0728/Agentic-AML-Triage)
-AI agents that investigate and rank money laundering alerts
+`PyTorch` `XGBoost` `FAISS` `FastAPI`
+
+</td>
+<td width="33%" valign="top">
+
+### 💬 [VoicePay](https://github.com/zhaoxian0728/Direct-Conversational-Transaction-Agent-DCTA-)
+Voice or text to payment drafts that the user approves
+
+Blocked **31/31** test prompt attacks
+
+`Python` `FastAPI` `LLM agents`
+
+</td>
+<td width="33%" valign="top">
+
+
+</td>
+</tr>
+</table>
 
 ## 🧰 Tech Stack
 
@@ -31,20 +67,10 @@ AI agents that investigate and rank money laundering alerts
   <img src="https://img.shields.io/badge/LoRA-111111?style=for-the-badge" />
 </p>
 
-<p><b>Languages</b></p>
-<p><img src="https://skillicons.dev/icons?i=py,java&theme=light" /></p>
+<p><b>Languages, Backend & Cloud</b></p>
+<p><img src="https://skillicons.dev/icons?i=py,java,fastapi,sqlite,docker,aws,git,github&theme=light" /></p>
 
-<p><b>Data, Backend & Cloud</b></p>
-<p><img src="https://skillicons.dev/icons?i=fastapi,sqlite,docker,aws,git,github&theme=light" /></p>
-
-</div>
-
-## 📫 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/tanzhaoxian/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zhaoxian0728@gmail.com)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f4c75,100:1b98a6&height=110&section=footer" />
 
 </div>
 
